@@ -1,0 +1,6 @@
+[2026-02-12]
+Command: git -C "C:\Users\kathi\Downloads\PrimtradeAi\Primtrade.ai" push -u origin master
+Result: FAILED (exit code 1)
+Error:
+remote: Permission to Kathir45/PrimtradeAi.git denied to Kathir-45.
+fatal: unable to access 'https://github.com/Kathir45/PrimtradeAi.git/': The requested URL returned error: 403
